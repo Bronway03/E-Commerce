@@ -1,0 +1,68 @@
+
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tienda de julian duarte — Partes de computadores</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <!-- En CodePen pega el CSS en la pestaña CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Tienda de <span class="owner-name">julian duarte</span></h1>
+        <p class="tagline">Componentes confiables para armar tu PC</p>
+      </div>
+
+      <div class="cart-trigger" id="cartTrigger" aria-haspopup="dialog" aria-expanded="false">
+        <button id="openCartBtn" class="cart-btn">
+          🛒 Carrito <span id="cartCount" class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main">
+    <section class="catalog">
+      <h2>Catálogo — Partes para computadores</h2>
+      <div id="productsGrid" class="grid"></div>
+    </section>
+
+    <aside id="cartSidebar" class="cart-sidebar" aria-hidden="true">
+      <div class="cart-header">
+        <h3>Tu carrito</h3>
+        <button id="closeCartBtn" class="close-btn">✕</button>
+      </div>
+
+      <div id="cartItems" class="cart-items">
+        <!-- Items dinámicos -->
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-summary">
+          <div>Total:</div>
+          <div id="cartTotal">$0.00</div>
+        </div>
+        <div class="cart-actions">
+          <button id="emptyCartBtn" class="btn btn-ghost">Vaciar carrito</button>
+          <button id="checkoutBtn" class="btn btn-primary">Finalizar compra</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Tienda de julian duarte — Componentes PC · Hecho con ❤️</small>
+    </div>
+  </footer>
+
+  <!-- En CodePen pega el JS en la pestaña JS -->
+  <script src="app.js"></script>
+</body>
+</html>
